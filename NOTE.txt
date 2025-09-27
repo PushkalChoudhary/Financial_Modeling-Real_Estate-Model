@@ -1,0 +1,3 @@
+Ensure iteration is enabled in Excel under:
+
+    File > Options > Formulas > Enable iterative calculation.
